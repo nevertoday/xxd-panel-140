@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 140｜Dry-media Visual Island: distils a photo into one small centred vignette, a visual island taking about a quarter to a third of the design, painted in opaque gouache, oil pastel and dry brush with broad simplified colour blocks, short rough strokes, paper showing through, dry-brush grain and irregular edges that break off and fade with no frame, in the photo's 2–4 brightest, liveliest colours lifted to a sunlit freshness on lots of clean warm white, with one short thin handwritten line nearby. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-140 or asks for gouache and oil pastel vignettes, dry-brush travel-journal sketches or small centred painted islands from a photo.",
-  "short_description": "干性手绘视觉岛：把照片画成白纸中央一小块水粉油画棒视觉岛，配一句纤细手写",
+  "short_description": "毛边小彩团·油画棒干刷·糕点盒衬纸：把照片画成白纸中央一小块水粉油画棒视觉岛，配一句纤细手写",
   "zh-CN": {
-    "name": "干性手绘视觉岛",
+    "name": "毛边小彩团·油画棒干刷·糕点盒衬纸",
+    "old_name": "干性手绘视觉岛",
+    "open": "白纸正中浮着一团带毛边的小画，底下配一句手写字。满屏景物，缩成了这么一小块亮色。",
+    "points": [
+      {
+        "title": "一道金光领着眼睛走",
+        "text": "帆船海鸥那张，最先勾住你的是一抹明黄。它从蓝海往上淌，连起船帆，指到右上的太阳。画面不大，眼睛却顺着金带从底看到顶。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "小片天空装不下这只雕",
+        "text": "云海白头雕那张，海雕和天空的分量换了位置。满屏的云海缩成几笔黄蓝，双翅却探出了彩块。一大一小比下来，倒像是这小片天装不下它。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "删掉大片背景，怎么让主体不像抠出来的贴纸？靠干刷毛边。用粗粝干笔收边，颜料露着纸底自然断开。不画框，主体就能和白纸贴自然。",
+    "trick_prompt": "暖白纸居中画小型视觉岛；取原图两到四种亮色，用水粉油画棒干刷出粗粝颗粒，边缘露纸自然断开不画框，下方配一句细手写字。",
+    "when": "主体清楚、带亮色的照片最合适。比如一束鲜花、几盘甜点，或晴天里的帆船和飞鸟。",
     "tagline": "把照片提炼成白纸中央一小块水粉油画棒画，像被珍藏的一段记忆。",
     "look": "照片被概括成一枚居中的小画，只占设计区的四分之一到三分之一左右，四周是大片干净暖白。画法是不透明水粉、油画棒、粉蜡笔加干刷：概括的大色块、短促粗粝的笔触，纸张透底、干刷颗粒明显，局部有一点厚涂；边缘不规则地断开、淡出，没有方框，也不是水彩晕染。颜色只挑照片里最明亮鲜活的 2–4 种，提亮成暖黄、橙、嫩绿、天空蓝、湖水青、珊瑚粉这类阳光感的色。下方或旁边配一句纤细、略歪的手写短句。",
     "traits": [
