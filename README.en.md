@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 140｜Dry-media Visual Island
+# XXD Panel 140｜Frayed Colour Patch · Dry-Brushed Oil Pastel · Cake-Box Liner
 
 **Distils your photo into a small gouache and oil-pastel island in the middle of a white page, like a kept memory.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A small, ragged-edged painting sits in the middle of white paper, with a handwritten line beneath it. A whole scene has been distilled into one bright little patch.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="A streak of gold leads the eye"><br><strong>A streak of gold leads the eye</strong><br>In the sailboat and seagull image, a flash of bright yellow catches your eye first. It runs up from the blue sea, links to the sail, then points to the sun at the upper right. The picture is small, but your eye follows that golden trail from bottom to top.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="This patch of sky can&#x27;t hold the eagle"><br><strong>This patch of sky can't hold the eagle</strong><br>In the bald eagle above the clouds image, the eagle and sky trade places in visual weight. The cloudscape across the frame shrinks to a few strokes of yellow and blue, while both wings reach out past the edge of the colour patch. Set one against the other, and the little patch of sky seems too small to hold it.</td>
+  </tr>
+</table>
+
+**Steal this trick:** How do you strip away a big background without making the subject look like a cut-out sticker? Let the dry-brushed edges do the work. Use coarse, dry oil pastel to rough up the edges; the colour breaks naturally where the paper shows through. With no frame, the subject sits naturally on the white paper.
+
+Copy this line:
+
+> A small visual island centred on warm white paper; use 2–4 bright colours from the source image, with coarse, grainy dry-brushed texture in gouache and oil pastel; let the paper show through and the edges break naturally, with no frame; add one fine handwritten line below.
+
+**When to use it:** This works best with photos that have a clear subject and bright colour, such as a bunch of flowers, a few plates of desserts, or a sailboat and birds on a sunny day.
+
+**Formerly:** Dry-media Visual Island<br>**Keywords:** Small centred visual island · Opaque gouache and oil pastel · Dry-brush grain · Irregular broken edges · 2–4 lively colours from the photo
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 140 prompt.
 
-- **What it looks like:** The photo is condensed into one small centred painting, roughly a quarter to a third of the design area, surrounded by plenty of clean warm white. It is painted in opaque gouache, oil pastel and soft pastel with dry brush: broad simplified colour blocks, short rough strokes, paper showing through, obvious dry-brush grain and a touch of thicker paint, with edges that break off and fade irregularly, no frame and no soft watercolour bleed. Only the photo's two to four brightest, liveliest colours are used, lifted into sunlit tones such as warm yellow, orange, fresh green, sky blue, lake teal and coral pink. A single short line in thin, slightly slanted handwriting sits below or beside it.
-- **Keywords:** Small centred visual island · Opaque gouache and oil pastel · Dry-brush grain · Irregular broken edges · 2–4 lively colours from the photo
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

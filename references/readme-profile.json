@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 140｜Dry-media Visual Island: distils a photo into one small centred vignette, a visual island taking about a quarter to a third of the design, painted in opaque gouache, oil pastel and dry brush with broad simplified colour blocks, short rough strokes, paper showing through, dry-brush grain and irregular edges that break off and fade with no frame, in the photo's 2–4 brightest, liveliest colours lifted to a sunlit freshness on lots of clean warm white, with one short thin handwritten line nearby. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-140 or asks for gouache and oil pastel vignettes, dry-brush travel-journal sketches or small centred painted islands from a photo.",
+  "skill_description": "XXD Panel 140｜Frayed Colour Patch · Dry-Brushed Oil Pastel · Cake-Box Liner: distils a photo into one small centred vignette, a visual island taking about a quarter to a third of the design, painted in opaque gouache, oil pastel and dry brush with broad simplified colour blocks, short rough strokes, paper showing through, dry-brush grain and irregular edges that break off and fade with no frame, in the photo's 2–4 brightest, liveliest colours lifted to a sunlit freshness on lots of clean warm white, with one short thin handwritten line nearby. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-140 or asks for gouache and oil pastel vignettes, dry-brush travel-journal sketches or small centred painted islands from a photo. Formerly Dry-media Visual Island.",
   "short_description": "毛边小彩团·油画棒干刷·糕点盒衬纸：把照片画成白纸中央一小块水粉油画棒视觉岛，配一句纤细手写",
   "zh-CN": {
     "name": "毛边小彩团·油画棒干刷·糕点盒衬纸",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Dry-media Visual Island",
+    "name": "Frayed Colour Patch · Dry-Brushed Oil Pastel · Cake-Box Liner",
+    "old_name": "Dry-media Visual Island",
+    "open": "A small, ragged-edged painting sits in the middle of white paper, with a handwritten line beneath it. A whole scene has been distilled into one bright little patch.",
+    "points": [
+      {
+        "title": "A streak of gold leads the eye",
+        "text": "In the sailboat and seagull image, a flash of bright yellow catches your eye first. It runs up from the blue sea, links to the sail, then points to the sun at the upper right. The picture is small, but your eye follows that golden trail from bottom to top.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "This patch of sky can't hold the eagle",
+        "text": "In the bald eagle above the clouds image, the eagle and sky trade places in visual weight. The cloudscape across the frame shrinks to a few strokes of yellow and blue, while both wings reach out past the edge of the colour patch. Set one against the other, and the little patch of sky seems too small to hold it.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "How do you strip away a big background without making the subject look like a cut-out sticker? Let the dry-brushed edges do the work. Use coarse, dry oil pastel to rough up the edges; the colour breaks naturally where the paper shows through. With no frame, the subject sits naturally on the white paper.",
+    "trick_prompt": "A small visual island centred on warm white paper; use 2–4 bright colours from the source image, with coarse, grainy dry-brushed texture in gouache and oil pastel; let the paper show through and the edges break naturally, with no frame; add one fine handwritten line below.",
+    "when": "This works best with photos that have a clear subject and bright colour, such as a bunch of flowers, a few plates of desserts, or a sailboat and birds on a sunny day.",
     "tagline": "Distils your photo into a small gouache and oil-pastel island in the middle of a white page, like a kept memory.",
     "look": "The photo is condensed into one small centred painting, roughly a quarter to a third of the design area, surrounded by plenty of clean warm white. It is painted in opaque gouache, oil pastel and soft pastel with dry brush: broad simplified colour blocks, short rough strokes, paper showing through, obvious dry-brush grain and a touch of thicker paint, with edges that break off and fade irregularly, no frame and no soft watercolour bleed. Only the photo's two to four brightest, liveliest colours are used, lifted into sunlit tones such as warm yellow, orange, fresh green, sky blue, lake teal and coral pink. A single short line in thin, slightly slanted handwriting sits below or beside it.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "乾性手描きの視覚島",
-    "tagline": "写真を白い紙の真ん中の小さなガッシュとオイルパステルの絵にまとめ、大切にしまった記憶のようにします。",
+    "name": "毛羽立つ小島・オイルパステルのかすれ塗り・菓子箱の敷き紙",
+    "old_name": "乾性手描きの視覚島",
+    "open": "白い紙の真ん中に、毛羽立った小さな絵がひとつ。下には手書きのひと言。画面いっぱいの景色が、こんなに小さな明るい色のかたまりにまとまりました。",
+    "points": [
+      {
+        "title": "金色の光が目を導く",
+        "text": "帆船とカモメの絵では、まず明るい黄色のひと筋が目に留まります。青い海から上へ流れ、帆を経て右上の太陽へ。小さな絵なのに、目は金色の帯をたどって下から上へ進みます。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "小さな空には収まらないワシ",
+        "text": "雲海と白頭ワシの絵では、ワシと空の存在感が入れ替わっています。画面いっぱいの雲海は黄色と青の数筆に縮まり、広げた翼は色のかたまりからはみ出しています。大小を見比べると、この小さな空にはワシが収まりきらないようです。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "広い背景を削っても、主役が切り抜きステッカーのように見えないようにするには？かすれた縁が頼りです。ガッシュとオイルパステルを粗くかすれ塗りすると、紙がところどころ見えて絵の具が自然に途切れます。枠を描かないので、主役が白い紙になじみます。",
+    "trick_prompt": "温かみのある白い紙の中央に、小さな色の島を描く。元の画像から明るい色を2〜4色選び、ガッシュとオイルパステルをかすれ塗りして粗い粒子を出す。縁は紙が見えるよう自然に途切れさせ、枠は描かない。下に細い手書き文字をひと言添える。",
+    "when": "主役がはっきりしていて、明るい色のある写真に向いています。たとえば花束や何皿かのデザート、晴れた日の帆船と飛ぶ鳥などです。",
+    "tagline": "写真を白い紙の中央に小さなガッシュとオイルパステルの絵としてまとめ、大切にしまっておきたい記憶のように仕上げます。",
     "look": "写真は中央に置いた一枚の小さな絵に凝縮され、デザイン部分のおよそ四分の一から三分の一ほどを占め、周りはたっぷりのきれいな温白です。描き方は不透明ガッシュ、オイルパステル、ソフトパステルにドライブラシを合わせたもの。大きくまとめた色面、短くざらついた筆致、紙の透け、はっきりしたドライブラシの粒子、ところどころ厚めの絵具。縁は不規則に途切れて消えていき、枠はなく、水彩のにじみでもありません。色は写真でいちばん明るく生き生きとした 2〜4 色だけを選び、暖かい黄、オレンジ、若草色、空色、湖の青緑、コーラルピンクのような日差しを感じる色に明るくします。下かそばに、細く少し傾いた手書きの短い一文を添えます。",
     "traits": [
-      "中央の小さな視覚島",
-      "不透明ガッシュとオイルパステル",
-      "ドライブラシの粒子",
-      "不規則な縁",
-      "写真から取った生き生きした 2〜4 色"
+      "中央に浮かぶ小さな色の島",
+      "不透明なガッシュとオイルパステル",
+      "かすれ塗りの粒子感",
+      "不規則にかすれた縁",
+      "元の写真から選んだ2〜4色の鮮やかな色"
     ],
     "good": [
       "明るく色鮮やかな旅や日常の写真：海辺、庭、果物の露店、夏の通り",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "건식 손그림 시각 섬",
-    "tagline": "사진을 흰 종이 한가운데의 작은 과슈·오일 파스텔 그림으로 압축해, 소중히 간직한 기억처럼 만듭니다.",
+    "name": "거친 색덩이 · 오일 파스텔 드라이 터치 · 과자 상자 속지",
+    "old_name": "건식 손그림 시각 섬",
+    "open": "하얀 종이 한가운데에 가장자리가 잔털처럼 보이는 작은 그림이 떠 있고, 아래에는 손글씨 한 줄이 놓여 있어요. 화면을 가득 채우던 풍경을 이렇게 작은 밝은 색 덩이 하나에 담았어요.",
+    "points": [
+      {
+        "title": "금빛 한 줄이 시선을 이끌어요",
+        "text": "요트와 갈매기 그림에서는 먼저 노란빛 한 줄이 눈에 들어와요. 파란 바다에서 위로 이어져 돛을 지나 오른쪽 위의 해를 가리켜요. 그림은 작지만, 눈은 금빛 띠를 따라 아래에서 위로 움직여요.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "작은 하늘에 다 담기지 않는 독수리",
+        "text": "구름바다와 흰머리수리 그림에서는 독수리와 하늘의 시각적 비중이 서로 뒤바뀌었어요. 화면 가득한 구름바다는 몇 번의 노란색과 파란색 붓질로 줄었고, 양쪽 날개는 색 덩이 밖으로 뻗어 나와요. 크고 작은 모습을 견주어 보면, 이 작은 하늘이 독수리를 다 담지 못하는 것 같아요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "넓은 배경을 덜어내고도 주인공이 오려 붙인 스티커처럼 보이지 않게 하려면 어떻게 할까요? 오일 파스텔 드라이 터치로 잔털 같은 가장자리를 내면 돼요. 거칠고 마른 붓질로 가장자리를 내면 물감이 자연스럽게 끊기고 그 사이로 종이 바탕이 드러나요. 테두리를 그리지 않으면 그림이 하얀 종이에 자연스럽게 어우러져요.",
+    "trick_prompt": "따뜻한 흰 종이 중앙에 작은 비주얼 아일랜드를 그림. 원본 사진에서 밝은 색 2~4가지를 골라 과슈와 오일 파스텔로 거칠고 알갱이 있는 드라이 터치 질감을 냄. 가장자리는 종이가 드러나며 자연스럽게 끊기게 하고 테두리는 그리지 않음. 아래에 가느다란 손글씨 한 줄을 더함.",
+    "when": "주인공이 분명하고 밝은 색이 돋보이는 사진에 잘 어울려요. 꽃다발이나 여러 접시의 디저트, 맑은 날의 요트와 새처럼요.",
+    "tagline": "사진을 흰 종이 한가운데 작은 과슈·오일 파스텔 그림으로 압축해, 오래 간직하고 싶은 기억처럼 담아내요.",
     "look": "사진은 가운데 놓인 작은 그림 한 점으로 압축되어 디자인 영역의 약 4분의 1에서 3분의 1을 차지하고, 주변은 넉넉하고 깨끗한 따뜻한 흰색입니다. 불투명 과슈, 오일 파스텔, 소프트 파스텔에 드라이 브러시를 더해 그립니다. 크게 정리한 색면, 짧고 거친 붓질, 비치는 종이, 뚜렷한 드라이 브러시 입자, 군데군데 두껍게 올린 물감이 있고, 가장자리는 불규칙하게 끊기며 사라지고 테두리 상자는 없으며 수채 번짐도 아닙니다. 색은 사진에서 가장 밝고 생기 있는 2~4가지만 골라 따뜻한 노랑, 주황, 연두, 하늘색, 호수 청록, 코랄 핑크처럼 햇살 같은 색으로 밝힙니다. 아래나 옆에는 가늘고 살짝 기울어진 손글씨 짧은 문장 하나를 둡니다.",
     "traits": [
-      "가운데의 작은 시각 섬",
+      "가운데 놓인 작은 그림 덩이",
       "불투명 과슈와 오일 파스텔",
-      "드라이 브러시 입자",
+      "오일 파스텔 드라이 터치의 거친 입자감",
       "불규칙한 가장자리",
-      "사진에서 뽑은 생기 있는 2~4색"
+      "원본 사진에서 고른 생생한 색 2~4가지"
     ],
     "good": [
       "밝고 색이 생생한 여행·일상 사진: 해변, 정원, 과일 노점, 여름 거리",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "جزيرة بصرية بوسائط جافة",
-    "tagline": "يختزل صورتك في جزيرة صغيرة مرسومة بالغواش والباستيل الزيتي وسط صفحة بيضاء، كذكرى محفوظة.",
+    "name": "بقعة لونية بحواف خشنة · فرك جاف بالباستيل · بطانة علبة حلوى",
+    "old_name": "جزيرة بصرية بوسائط جافة",
+    "open": "في وسط الورقة البيضاء تطفو رسمة صغيرة بحواف مشعثة، وتحتها عبارة بخط اليد. مشهد كامل انكمش إلى هذه البقعة المضيئة.",
+    "points": [
+      {
+        "title": "شريط ذهبي يقود العين",
+        "text": "في مشهد المركب الشراعي والنورس، أول ما يلفت النظر لمسة صفراء ذهبية. تمتد من البحر الأزرق صعوداً، وتصل إلى الشراع ثم تشير إلى الشمس في أعلى يمين الصورة. المساحة صغيرة، لكن العين تتبع الشريط الذهبي من أسفل الصورة إلى أعلاها.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "سماء صغيرة لا تتسع لهذا النسر",
+        "text": "في مشهد النسر ذي الرأس الأبيض فوق بحر السحب، يتغيّر الوزن البصري بين النسر والسماء. انكمش بحر السحب الممتد على كامل الصورة إلى بضع لمسات صفراء وزرقاء، بينما برز الجناحان خارج كتلة الألوان. وبالمقارنة بينهما، تبدو رقعة السماء الصغيرة كأنها لا تتسع له.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "كيف تحذف مساحة كبيرة من الخلفية من دون أن يبدو العنصر كملصق مقصوص؟ استخدم الفرك الجاف لتكوين حواف خشنة ومتقطعة. مرّر فرشاة خشنة وجافة على الأطراف، ودع لون الورق يظهر بينها وينقطع طبيعياً. من دون إطار، ينسجم العنصر مع الورقة البيضاء.",
+    "trick_prompt": "ارسم جزيرة بصرية صغيرة في وسط ورق أبيض دافئ؛ استخدم من الصورة الأصلية لونين إلى أربعة ألوان زاهية، واستخدم الغواش والباستيل الزيتي بتقنية الفرك الجاف لتكوين حبيبات خشنة، واترك الورق ظاهراً عند الحواف مع انقطاع اللون طبيعياً من دون إطار، وأضف أسفلها عبارة بخط يد رفيع.",
+    "when": "تناسب هذه الطريقة الصور التي يكون موضوعها واضحاً وألوانها زاهية، مثل باقة زهور أو بضعة أطباق من الحلوى أو مركب شراعي وطيور في يوم مشمس.",
+    "tagline": "يختزل صورتك إلى بقعة صغيرة من الغواش والباستيل الزيتي في وسط ورقة بيضاء، كأنها ذكرى عزيزة تحتفظ بها.",
     "look": "تُكثَّف الصورة في لوحة صغيرة واحدة في المنتصف، تشغل نحو ربع إلى ثلث مساحة التصميم، ويحيط بها أبيض دافئ نظيف واسع. تُرسم بالغواش المعتم والباستيل الزيتي والباستيل الطري مع الفرشاة الجافة: كتل لونية عريضة مبسّطة، وضربات قصيرة خشنة، وورق يظهر من بين الألوان، وحبيبات واضحة للفرشاة الجافة، ولمسة طلاء أسمك هنا وهناك، مع حواف تنقطع وتتلاشى بشكل غير منتظم، بلا إطار ولا انسياب مائي ناعم. لا تُستخدم إلا ألمع ألوان الصورة وأكثرها حيوية، من اثنين إلى أربعة، وتُرفع إلى درجات مشمسة كالأصفر الدافئ والبرتقالي والأخضر الطري والأزرق السماوي وأخضر البحيرة والوردي المرجاني. وتحتها أو بجانبها جملة قصيرة واحدة بخط يد رفيع مائل قليلاً.",
     "traits": [
-      "جزيرة بصرية صغيرة في المنتصف",
+      "جزيرة بصرية صغيرة في الوسط",
       "غواش معتم وباستيل زيتي",
-      "حبيبات الفرشاة الجافة",
-      "حواف متكسّرة غير منتظمة",
-      "ألوان حيّة من الصورة (2–4)"
+      "حبيبات جافة",
+      "حواف غير منتظمة",
+      "2–4 ألوان زاهية من الصورة الأصلية"
     ],
     "good": [
       "صور سفر أو حياة يومية مشرقة وملوّنة: شاطئ، حديقة، كشك فواكه، شارع صيفي",

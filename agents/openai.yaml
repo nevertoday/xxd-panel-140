@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 140"
   short_description: "毛边小彩团·油画棒干刷·糕点盒衬纸：把照片画成白纸中央一小块水粉油画棒视觉岛，配一句纤细手写"
-  default_prompt: "Use $xxd-panel-140 to turn my photo into Dry-media Visual Island artwork."
+  default_prompt: "Use $xxd-panel-140 to turn my photo into Frayed Colour Patch artwork."
